@@ -10,7 +10,7 @@
   ============================================================================
   Geliştirici : ECA Works
   E-posta     : funnywatch29@gmail.com
-  Son güncelleme: 25 Kasım 2026 / 25 November 2026
+  Son güncelleme: 30 Kasım 2026 / 30 November 2026
   İletişim bilgisi değişirse hem TR hem EN bölümündeki 10. karta bakın.
   ============================================================================
 -->
@@ -189,7 +189,7 @@
   <!-- ==================== TÜRKÇE ==================== -->
   <main id="doc-tr" lang="tr">
     <p class="meta">
-      <strong>Gizlilik Politikası</strong> · Son güncelleme: <strong>25 Kasım 2026</strong> · Yürürlük tarihi: <strong>25 Kasım 2026</strong>
+      <strong>Gizlilik Politikası</strong> · Son güncelleme: <strong>30 Kasım 2026</strong> · Yürürlük tarihi: <strong>30 Kasım 2026</strong>
     </p>
 
     <section class="card">
@@ -208,9 +208,10 @@
       <div class="note">
         <p>
           <strong>Kısa özet:</strong> Oyun sizden ad, e-posta, telefon numarası, konum veya kişi listesi gibi
-          kişisel bilgiler <strong>istemez ve sunucularımıza göndermez</strong>. Oyun ilerlemeniz yalnızca
-          kendi cihazınızda saklanır. Yalnızca isteğe bağlı ödüllü reklamları izlediğinizde Google AdMob,
-          reklam sunmak için cihaz bilgilerini işler.
+          kişisel bilgiler <strong>istemez ve sunucularımıza göndermez</strong>. Oyun ilerlemeniz
+          kendi cihazınızda saklanır. Oyun, <strong>Google AdMob</strong> üzerinden banner ve isteğe bağlı
+          ödüllü reklamlar gösterir; reklamların sunulabilmesi için Google, uygulama açıldığında cihaz ve reklam
+          bilgilerini işler. Uygulama ayrıca güncelleme kontrolü için <strong>Google Play</strong> ile iletişim kurar.
         </p>
       </div>
     </section>
@@ -218,19 +219,28 @@
     <section class="card">
       <h2><span class="num">02</span> Cihazınızda Saklanan Veriler</h2>
       <p>
-        Oyun, hesap oluşturmanızı gerektirmez. Aşağıdaki oyun verileri yalnızca cihazınızdaki uygulama
-        depolama alanında (<em>localStorage</em>) tutulur ve <strong>hiçbir sunucuya aktarılmaz</strong>:
+        Oyun, hesap oluşturmanızı gerektirmez. Aşağıdaki oyun verileri yalnızca cihazınızda, uygulamanın
+        özel depolama alanında (uygulama içi <em>localStorage</em> ve Android uygulama ayarları) tutulur ve
+        <strong>geliştiricinin ya da üçüncü tarafların hiçbir sunucusuna gönderilmez</strong>:
       </p>
       <ul>
-        <li>Oyun kaydı: merge tahtası, yıldız ve altın miktarı, enerji durumu, tamamlanan görevler ve senaryo ilerlemesi</li>
+        <li>Oyun kaydı: merge tahtası, yıldız ve altın miktarı, enerji durumu, seviye, tamamlanan görevler ve senaryo ilerlemesi</li>
         <li>Seçtiğiniz dekorasyonlar ve restorasyon tercihleri</li>
         <li>Ses açık/kapalı durumu ve seçtiğiniz dil (Türkçe / İngilizce)</li>
+        <li>Profilinizde isteğe bağlı olarak girdiğiniz görünen ad</li>
         <li>Reklam izleme ile kazanılan ödüller ve açılan içerikler</li>
       </ul>
       <p>
+        Kaydınız bozulmaya karşı aynı cihazdaki uygulama depolamasında ikinci bir kopya olarak da saklanır.
         Bu veriler sizin kontrolünüzdedir. Oyunu kaldırdığınızda veya
         <em>Ayarlar → Uygulamalar → Ashes &amp; Secrets → Depolama → Verileri temizle</em> yolunu izlediğinizde
-        kalıcı olarak silinir. Oyun içindeki <strong>Sıfırla</strong> seçeneği de kaydı cihazdan siler.
+        kalıcı olarak silinir.
+      </p>
+      <p>
+        Cihazınızda <strong>Android yedeklemesi</strong> açıksa, Android bu uygulama verilerinizi sizin
+        Google hesabınıza yedekleyebilir ve yeni bir cihaza geri yükleyebilir. Bu yedekleme Android tarafından
+        yönetilir; geliştirici bu verilere erişemez. Yedeklemeyi cihazınızın sistem ayarlarından kapatabilir
+        veya Google hesabınızdan silebilirsiniz.
       </p>
     </section>
 
@@ -246,17 +256,25 @@
         <li>Kullanım alışkanlıklarını izleyen geliştirici tarafı analiz/telemetri verileri</li>
       </ul>
       <p>
-        Uygulama yalnızca <strong>İnternet erişimi</strong> iznini kullanır; bu izin reklamların yüklenebilmesi
-        için gereklidir. Kamera, mikrofon, konum ve kişiler izinleri istenmez.
+        Profil bölümünde görünen ad girmek tamamen isteğe bağlıdır ve bu ad cihazdan çıkmaz (02. bölüm).
+      </p>
+      <p>
+        Uygulama kamera, mikrofon, konum, kişiler, SMS veya dosya izni <strong>istemez</strong>. Kullandığı
+        izinler şunlardır: <strong>İnternet erişimi</strong> ve <strong>ağ durumu</strong> (reklam yüklemek ve
+        güncelleme kontrolü için) ile reklam SDK'sının bildirdiği <strong>reklam kimliği</strong> (AD_ID) izni.
+        Bunlar çalışma zamanında sizden onay isteyen izinler değildir.
       </p>
     </section>
 
     <section class="card">
       <h2><span class="num">04</span> Reklamlar ve Üçüncü Taraf Hizmetler</h2>
       <p>
-        Oyun ücretsizdir ve isteğe bağlı <strong>ödüllü reklamlar</strong> (rewarded video) ile finanse edilir.
-        Reklamları izlemek zorunlu değildir; yalnızca ek enerji gibi bir ödül almak istediğinizde kendiniz başlatırsınız.
-        Reklamlar <strong>Google AdMob</strong> (Google Mobile Ads SDK) aracılığıyla sunulur.
+        Oyun ücretsizdir ve <strong>Google AdMob</strong> (Google Mobile Ads SDK) aracılığıyla sunulan
+        <strong>banner</strong> ve <strong>ödüllü reklamlarla</strong> finanse edilir.
+        Banner reklamlar, oyun açıkken ana ekranın altında otomatik olarak gösterilir.
+        Ödüllü reklamlar (rewarded video) isteğe bağlıdır: yalnızca ek enerji gibi bir ödül almak
+        istediğinizde kendiniz başlatırsınız. Reklam SDK'sı uygulama açıldığında başlatılır ve reklam
+        isteği yapabilmek için aşağıdaki cihaz bilgilerini kullanır.
       </p>
 
       <h3>Google tarafından işlenebilecek veriler</h3>
@@ -292,9 +310,18 @@
         Onay vermemeniz oyunun temel işlevlerini kullanmanızı engellemez.
       </p>
 
+      <h3>Google Play uygulama içi güncellemeleri</h3>
+      <p>
+        Uygulama her açıldığında <strong>Google Play</strong>'e yeni bir sürüm yayımlanmış olup olmadığını sorar;
+        yeni sürüm varsa size bir güncelleme penceresi gösterilir ve güncelleme Google Play üzerinden yapılır.
+        Bu kontrol yalnızca uygulamanın sürüm bilgisiyle çalışır; oyun kaydınız ya da diğer oyun verileriniz
+        Google Play ile paylaşılmaz. Bu hizmet Google Play'in kendi gizlilik politikasına tabidir.
+      </p>
+
       <h3>Diğer üçüncü taraflar</h3>
       <p>
-        Oyun; geliştirici tarafından işletilen bir sunucu, bulut kayıt servisi, sosyal medya girişi,
+        Reklam kitaplığı (Google AdMob) ve uygulama içi güncelleme kitaplığı (Google Play) dışında
+        oyun; geliştirici tarafından işletilen bir sunucu, bulut kayıt servisi, sosyal medya girişi,
         konum servisi veya üçüncü taraf analiz/pazarlama SDK’sı <strong>kullanmaz</strong>.
         Uygulama içi satın alma bulunmamaktadır; bu nedenle ödeme bilgisi işlenmez.
       </p>
@@ -309,8 +336,8 @@
       </p>
       <p>
         Kişisel verilerinizi <strong>satmayız, kiralamayız ve pazarlama amacıyla üçüncü taraflarla paylaşmayız</strong>.
-        Yalnızca reklam sunumu için Google ile sınırlı teknik veri paylaşımı gerçekleşir. Yasal bir zorunluluk
-        hâlinde yetkili kamu kurumlarıyla mevzuatın öngördüğü ölçüde paylaşım yapılabilir.
+        Yalnızca reklam sunumu ve uygulama güncelleme kontrolü için Google ile sınırlı teknik veri paylaşımı
+        gerçekleşir. Yasal bir zorunluluk hâlinde yetkili kamu kurumlarıyla mevzuatın öngördüğü ölçüde paylaşım yapılabilir.
       </p>
       <p>
         Google’ın sunucuları Türkiye dışında bulunabildiğinden, reklam verileri yurt dışına aktarılabilir.
@@ -323,6 +350,8 @@
       <p>
         Oyun kaydı, siz silene veya uygulamayı kaldırana kadar cihazınızda kalır. Geliştirici tarafında
         saklanan bir kullanıcı veritabanı yoktur. Reklam verilerinin saklama süresi Google’ın politikalarına tabidir.
+        Android yedeklemesiyle oluşturulan kopya, siz uygulama verilerini sildiğinizde veya yedeği Google
+        hesabınızdan kaldırdığınızda silinir.
       </p>
       <p>
         Cihazdaki veriler uygulamanın kendi korumalı alanında tutulur. Yine de hiçbir yöntem mutlak güvenlik
@@ -340,8 +369,8 @@
         bize ulaşın; gerekli silme işlemini yapalım.
       </p>
       <p>
-        Ebeveynler, çocuklarının cihazındaki oyun verilerini uygulama ayarlarından veya cihaz ayarlarından
-        tamamen silebilir.
+        Ebeveynler, çocuklarının cihazındaki oyun verilerini cihaz ayarlarından (uygulama verilerini
+        temizleyerek veya uygulamayı kaldırarak) tamamen silebilir.
       </p>
     </section>
 
@@ -381,11 +410,19 @@
           </tr>
           <tr>
             <td>Reklam amaçlı üçüncü taraf verisi</td>
-            <td>Google AdMob; cihaz/reklam kimliği ve IP tabanlı yaklaşık konum işleyebilir.</td>
+            <td>Google AdMob (banner ve ödüllü reklam); cihaz/reklam kimliği ve IP tabanlı yaklaşık konum işleyebilir.</td>
+          </tr>
+          <tr>
+            <td>Uygulama güncellemeleri</td>
+            <td>Google Play ile yalnızca sürüm kontrolü yapılır; oyun verisi paylaşılmaz.</td>
+          </tr>
+          <tr>
+            <td>Cihaz üzerindeki kayıt</td>
+            <td>Uygulama depolamasında ve Android yedeklemesiyle (kullanıcı açıksa) kullanıcının Google hesabında.</td>
           </tr>
           <tr>
             <td>Verilerin şifrelenmesi</td>
-            <td>Reklam istekleri HTTPS/TLS üzerinden iletilir.</td>
+            <td>Reklam ve güncelleme istekleri HTTPS/TLS üzerinden iletilir.</td>
           </tr>
           <tr>
             <td>Veri silme</td>
@@ -421,7 +458,7 @@
   <!-- ==================== ENGLISH ==================== -->
   <main id="doc-en" lang="en" hidden>
     <p class="meta">
-      <strong>Privacy Policy</strong> · Last updated: <strong>25 November 2026</strong> · Effective date: <strong>25 November 2026</strong>
+      <strong>Privacy Policy</strong> · Last updated: <strong>30 November 2026</strong> · Effective date: <strong>30 November 2026</strong>
     </p>
 
     <section class="card">
@@ -440,9 +477,10 @@
       <div class="note">
         <p>
           <strong>In short:</strong> The game does <strong>not</strong> ask for or send us your name, email,
-          phone number, location or contacts. Your game progress is stored only on your own device.
-          Only when you choose to watch an optional rewarded ad does Google AdMob process device
-          information in order to serve that ad.
+          phone number, location or contacts. Your game progress is stored on your own device.
+          The game shows banner ads and optional rewarded ads through <strong>Google AdMob</strong>;
+          to deliver them, Google processes device and advertising information whenever the app is opened.
+          The app also contacts <strong>Google Play</strong> to check for updates.
         </p>
       </div>
     </section>
@@ -450,19 +488,26 @@
     <section class="card">
       <h2><span class="num">02</span> Data Stored on Your Device</h2>
       <p>
-        The game does not require an account. The following game data is kept only in the app’s local
-        storage on your device (<em>localStorage</em>) and is <strong>never uploaded to a server</strong>:
+        The game does not require an account. The following game data is kept only on your device, in the
+        app’s private storage (in-app <em>localStorage</em> and Android app settings), and is
+        <strong>never sent to any server operated by us or by third parties</strong>:
       </p>
       <ul>
-        <li>Game save: merge board, stars and gold, energy, completed quests and story progress</li>
+        <li>Game save: merge board, stars and gold, energy, level, completed quests and story progress</li>
         <li>Your chosen decorations and restoration preferences</li>
         <li>Sound on/off setting and selected language (Turkish / English)</li>
+        <li>The display name you may optionally enter in your profile</li>
         <li>Rewards earned by watching ads and unlocked content</li>
       </ul>
       <p>
-        You remain in control of this data. Uninstalling the game, or going to
+        As protection against data loss, a second copy of your save is kept in the app’s storage on the same
+        device. You remain in control of this data. Uninstalling the game, or going to
         <em>Settings → Apps → Ashes &amp; Secrets → Storage → Clear data</em>, permanently deletes it.
-        The in-game <strong>Reset</strong> option also erases the save from your device.
+      </p>
+      <p>
+        If <strong>Android backup</strong> is enabled on your device, Android may back up this app data to your
+        Google Account and restore it on a new device. This backup is managed by Android; the developer cannot
+        access it. You can turn backup off in your device’s system settings or delete it from your Google Account.
       </p>
     </section>
 
@@ -478,17 +523,24 @@
         <li>Developer-side analytics or telemetry that tracks your behaviour</li>
       </ul>
       <p>
-        The app requests only the <strong>Internet</strong> permission, which is required to load ads.
-        Camera, microphone, location and contacts permissions are not requested.
+        Entering a display name in the profile is entirely optional, and that name never leaves your device (see section 02).
+      </p>
+      <p>
+        The app does <strong>not</strong> request camera, microphone, location, contacts, SMS or file permissions.
+        The permissions it uses are: <strong>Internet access</strong> and <strong>network state</strong> (to load ads
+        and check for updates), plus the <strong>advertising ID</strong> (AD_ID) permission declared by the ads SDK.
+        None of these are permissions that prompt you at runtime.
       </p>
     </section>
 
     <section class="card">
       <h2><span class="num">04</span> Advertising and Third-Party Services</h2>
       <p>
-        The game is free and is funded by optional <strong>rewarded video ads</strong>. Watching ads is never
-        mandatory; you start one yourself only when you want an extra reward such as energy.
-        Ads are served through <strong>Google AdMob</strong> (Google Mobile Ads SDK).
+        The game is free and is funded by <strong>banner</strong> and <strong>rewarded ads</strong> served through
+        <strong>Google AdMob</strong> (Google Mobile Ads SDK). Banner ads are shown automatically at the bottom
+        of the main screen while the game is open. Rewarded video ads are optional: you start one yourself only
+        when you want an extra reward such as energy. The ads SDK is initialised when the app opens and uses the
+        device information listed below to request ads.
       </p>
 
       <h3>Data that Google may process</h3>
@@ -523,9 +575,18 @@
         prevent you from using the core features of the game.
       </p>
 
+      <h3>Google Play in-app updates</h3>
+      <p>
+        Each time the app opens it asks <strong>Google Play</strong> whether a newer version has been released.
+        If so, an update prompt is shown and the update is carried out through Google Play. This check only
+        involves the app’s version information; your game save and other game data are not shared with
+        Google Play. The service is governed by Google Play’s own privacy policy.
+      </p>
+
       <h3>Other third parties</h3>
       <p>
-        The game does <strong>not</strong> use any developer-operated server, cloud save service, social login,
+        Apart from the advertising library (Google AdMob) and the in-app update library (Google Play), the
+        game does <strong>not</strong> use any developer-operated server, cloud save service, social login,
         location service, or third-party analytics/marketing SDK. There are no in-app purchases, so no payment
         information is processed.
       </p>
@@ -539,8 +600,8 @@
       </p>
       <p>
         We <strong>do not sell, rent or share</strong> your personal data with third parties for marketing.
-        Only limited technical data is shared with Google for ad delivery. Where legally required, data may be
-        disclosed to competent public authorities to the extent prescribed by law.
+        Only limited technical data is shared with Google for ad delivery and update checks. Where legally
+        required, data may be disclosed to competent public authorities to the extent prescribed by law.
       </p>
       <p>
         Google’s servers may be located outside Türkiye, so ad-related data may be transferred abroad. Such
@@ -553,6 +614,8 @@
       <p>
         Your game save remains on your device until you delete it or uninstall the app. We maintain no
         user database on the developer side. Retention of ad data is governed by Google’s policies.
+        A copy created by Android backup is removed when you clear the app’s data or delete the backup
+        from your Google Account.
       </p>
       <p>
         On-device data is kept within the app’s own sandbox. No method of storage is completely secure, so we
@@ -570,8 +633,8 @@
         deletion steps.
       </p>
       <p>
-        Parents can fully erase the game data on a child’s device through the in-game settings or the device
-        settings.
+        Parents can fully erase the game data on a child’s device through the device settings
+        (by clearing the app’s data or uninstalling the app).
       </p>
     </section>
 
@@ -609,11 +672,19 @@
           </tr>
           <tr>
             <td>Third-party advertising data</td>
-            <td>Google AdMob may process device/advertising ID and IP-based approximate location.</td>
+            <td>Google AdMob (banner and rewarded ads) may process device/advertising ID and IP-based approximate location.</td>
+          </tr>
+          <tr>
+            <td>App updates</td>
+            <td>Only a version check with Google Play; no game data is shared.</td>
+          </tr>
+          <tr>
+            <td>On-device save</td>
+            <td>App storage, plus the user’s Google Account through Android backup (if the user has it enabled).</td>
           </tr>
           <tr>
             <td>Encryption in transit</td>
-            <td>Ad requests are sent over HTTPS/TLS.</td>
+            <td>Ad and update requests are sent over HTTPS/TLS.</td>
           </tr>
           <tr>
             <td>Data deletion</td>
